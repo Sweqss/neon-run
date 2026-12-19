@@ -19,6 +19,3 @@ python3 main.py
 - **S / ↓**: brake
 - **P**: pause or resume
 - **Enter / Space**: start or restart
-
-"i dont like coding"
--bobby coder 2026
